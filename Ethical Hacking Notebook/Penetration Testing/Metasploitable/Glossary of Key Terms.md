@@ -1,0 +1,21 @@
+##
+- **Metasploit Project:** A Ruby-based, modular penetration testing platform that facilitates writing, testing, and executing exploit code.
+- **Metasploit Framework (MSF):** A suite of tools within the Metasploit Project used for testing security vulnerabilities, enumerating networks, executing attacks, and evading detection.
+- **msfconsole:** The most popular, console-based, and centralized interface to the Metasploit Framework, providing access to most of its features.
+- **Module:** Prepared scripts within Metasploit with specific purposes and functions, organized into types like Auxiliary, Exploits, and Payloads.
+- **Auxiliary Module:** Metasploit modules that provide extra assistance and functionality, such as scanning, fuzzing, sniffing, and administrative capabilities.
+- **Exploit Module:** Modules designed to take advantage of a vulnerability in a system to deliver a payload, often containing proofs of concept (POCs).
+- **Payload:** Code that runs remotely on a target system after a successful exploit, typically to establish a connection (shell) back to the attacker machine.
+- **Single Payload:** A type of payload that contains both the exploit and the entire shellcode for a selected task, making it stable and self-contained.
+- **Stager Payload:** A payload component that establishes an initial connection between the attacker and victim, then downloads "stages" to perform further tasks.
+- **Stage Payload:** Components downloaded by stager payloads that provide advanced features with no size limits, such as Meterpreter.
+- **Encoder:** Metasploit components that assist in making payloads compatible with different processor architectures and help in antivirus evasion.
+- **NOP (No Operation code):** Modules used to keep payload sizes consistent across exploit attempts.
+- **Post Module:** Modules used for post-exploitation activities, such as gathering information, pivoting deeper into a network, or performing privilege escalation.
+- **Plugin:** Additional scripts or software (often third-party) that can be integrated within the msfconsole or Metasploit Pro environments to extend functionality.
+- **Target:** The unique Operating Systems (OS) or specific software versions that a Metasploit module has been tested to run on.
+- **Database:** A system within msfconsole (typically PostgreSQL) that keeps track of assessment results, scan findings, and discovered data, facilitating organization and integration with third-party tools.
+- **Meterpreter:** An advanced, in-memory payload that provides an interactive shell with extensive post-exploitation capabilities.
+- **Kiwi:** An msfconsole extension for more advanced testing, often used for credential dumping and other post-exploitation tasks.
+- **RHOST:** A Metasploit option used to set the IP address of the remote target system.
+- **db update:** A command used in msfconsole to update Metasploit's database of exploits and vulnerabilities to the latest version.
