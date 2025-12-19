@@ -1,1 +1,1 @@
-This is a git repo for my vault I use for note taking
+This is originally an obsidian vault and a place to learn from my various cybersecurity operation and management notes and web-clippings. This includes notes on ethical hacking and bug bounty hunting as well. Keep in mind this is an ongoing process and far from a completed state.
